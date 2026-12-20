@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Archival OCR Econ Audit — Gold vs OCR Diff Viewer</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 860px; margin: 28px auto; padding: 0 18px; color: #0f172a; background: #f8fafc; }
+  h1 { font-size: 1.45rem; border-bottom: 3px solid #e77500; padding-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #cbd5e1; margin-top: 14px; }
+  th { background: #0f172a; color: #fff; padding: 8px; text-align: left; }
+  td { padding: 8px; border-bottom: 1px solid #e2e8f0; font-family: ui-monospace, monospace; }
+  .ok { background: #dcfce7; color: #166534; }
+  .bad { background: #fee2e2; color: #991b1b; font-weight: 700; }
+</style>
+</head>
+<body>
+  <h1>Archival OCR Audit — Gold vs. OCR Diff Viewer (Demo Fixture)</h1>
+  <p>Drop your real 100-row human-audited BLS/FRASER JSON comparison into <code>PAIRS</code> below to visually catch classic archival OCR errors (<code>0</code> vs <code>O</code>, <code>1</code> vs <code>l</code>, shifted decimal points).</p>
+  <table>
+    <thead><tr><th>Row</th><th>Field</th><th>Gold (Human)</th><th>OCR Output</th><th>Status</th></tr></thead>
+    <tbody id="tb"></tbody>
+  </table>
+<script>
+const PAIRS = [
+  {r:1, f:"state", g:"New York", p:"New York"},
+  {r:1, f:"year", g:"1968", p:"1968"},
+  {r:1, f:"min_wage", g:"1.60", p:"1.60"},
+  {r:2, f:"state", g:"Maine", p:"Maine"},
+  {r:2, f:"year", g:"1968", p:"1968"},
+  {r:2, f:"min_wage", g:"1.40", p:"1.4O"}
+];
+document.getElementById("tb").innerHTML = PAIRS.map(x => {
+  const ok = x.g === x.p;
+  return `<tr><td>${x.r}</td><td>${x.f}</td><td>${x.g}</td><td class="${ok?'ok':'bad'}">${x.p}</td><td>${ok?'MATCH':'MISMATCH (0/O)'}</td></tr>`;
+}).join("");
+</script>
+</body>
+</html>
