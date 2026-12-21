@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "status": "PART1_WB267_COMPLETE_35_OF_100",
-  "completed_by_human": 35,
+  "status": "IN_PROGRESS_49_OF_100_HUMAN_VERIFIED",
+  "completed_by_human": 49,
   "target_rows": 100,
   "rows": [
     {
@@ -423,6 +423,174 @@
       "occupation_or_coverage": "Restaurant No. 9 \u2014 Service employees, full board and lodging",
       "raw_printed_rate": "50 cents an hour (full board and lodging)",
       "notes": "40 a week; printed p. 37"
+    },
+    {
+      "row_id": 36,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1943",
+      "min_wage": "16.00",
+      "rate_unit": "week",
+      "occupation_or_coverage": "Retail No. 1-A \u2014 Experienced (weekly)",
+      "raw_printed_rate": "$16 a week",
+      "notes": "Standard workweek, i.e., 48 a week (8 a day, 6 days) or 42 a week (6 a day, 7 days); printed p. 10"
+    },
+    {
+      "row_id": 37,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1943",
+      "min_wage": "0.35",
+      "rate_unit": "hour",
+      "occupation_or_coverage": "Retail No. 1-A \u2014 Experienced (hourly)",
+      "raw_printed_rate": "35 cents an hour",
+      "notes": "Less than 4 days a week, 8 hours each; printed p. 10"
+    },
+    {
+      "row_id": 38,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1943",
+      "min_wage": "12.50",
+      "rate_unit": "week",
+      "occupation_or_coverage": "Retail No. 1-A \u2014 Inexperienced: First 6 months (weekly)",
+      "raw_printed_rate": "$12.50 a week",
+      "notes": "Same as for experienced; printed p. 10"
+    },
+    {
+      "row_id": 39,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1943",
+      "min_wage": "0.275",
+      "rate_unit": "hour",
+      "occupation_or_coverage": "Retail No. 1-A \u2014 Inexperienced: First 6 months (hourly)",
+      "raw_printed_rate": "27 1/2 cents an hour",
+      "notes": "Same as for experienced; printed p. 10"
+    },
+    {
+      "row_id": 40,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1943",
+      "min_wage": "14.00",
+      "rate_unit": "week",
+      "occupation_or_coverage": "Retail No. 1-A \u2014 Inexperienced: Second 6 months (weekly)",
+      "raw_printed_rate": "$14 a week",
+      "notes": "Do. (Same as for experienced); printed p. 10"
+    },
+    {
+      "row_id": 41,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1943",
+      "min_wage": "0.30",
+      "rate_unit": "hour",
+      "occupation_or_coverage": "Retail No. 1-A \u2014 Inexperienced: Second 6 months (hourly)",
+      "raw_printed_rate": "30 cents an hour",
+      "notes": "Same as for experienced; printed p. 10"
+    },
+    {
+      "row_id": 42,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "18.72",
+      "rate_unit": "week",
+      "occupation_or_coverage": "Laundry and dry cleaning No. 2-A \u2014 Laundry (weekly)",
+      "raw_printed_rate": "$18.72 a week",
+      "notes": "36 a week; printed p. 10"
+    },
+    {
+      "row_id": 43,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "0.52",
+      "rate_unit": "hour",
+      "occupation_or_coverage": "Laundry and dry cleaning No. 2-A \u2014 Laundry (hourly)",
+      "raw_printed_rate": "52 cents an hour",
+      "notes": "Over 36 a week or during periods when basic weekly minimum need not be paid; printed p. 10"
+    },
+    {
+      "row_id": 44,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "0.57",
+      "rate_unit": "hour",
+      "occupation_or_coverage": "Laundry and dry cleaning No. 2-A \u2014 Laundry (part time)",
+      "raw_printed_rate": "57 cents an hour",
+      "notes": "Less than 36 a week; printed p. 10"
+    },
+    {
+      "row_id": 45,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "21.60",
+      "rate_unit": "week",
+      "occupation_or_coverage": "Laundry and dry cleaning No. 2-A \u2014 Dry cleaning (weekly)",
+      "raw_printed_rate": "$21.60 a week",
+      "notes": "36 a week; printed p. 10"
+    },
+    {
+      "row_id": 46,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "0.60",
+      "rate_unit": "hour",
+      "occupation_or_coverage": "Laundry and dry cleaning No. 2-A \u2014 Dry cleaning (hourly)",
+      "raw_printed_rate": "60 cents an hour",
+      "notes": "Over 36 a week or during periods when basic weekly minimum need not be paid; printed p. 10"
+    },
+    {
+      "row_id": 47,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "0.66",
+      "rate_unit": "hour",
+      "occupation_or_coverage": "Laundry and dry cleaning No. 2-A \u2014 Dry cleaning (part time)",
+      "raw_printed_rate": "66 cents an hour",
+      "notes": "Less than 36 a week; printed p. 10"
+    },
+    {
+      "row_id": 48,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arkansas",
+      "year": "1915",
+      "min_wage": "1.25",
+      "rate_unit": "day",
+      "occupation_or_coverage": "Arkansas statutory \u2014 Females: Experienced",
+      "raw_printed_rate": "$1.25 a day",
+      "notes": "8 a day, 6 days a week; printed p. 10"
+    },
+    {
+      "row_id": 49,
+      "source_doc": "WB-227",
+      "page": "13",
+      "state": "Arkansas",
+      "year": "1915",
+      "min_wage": "1.00",
+      "rate_unit": "day",
+      "occupation_or_coverage": "Arkansas statutory \u2014 Females: Inexperienced (6 months)",
+      "raw_printed_rate": "$1 a day",
+      "notes": "Do. (8 a day, 6 days a week); printed p. 10"
     }
   ]
 }
