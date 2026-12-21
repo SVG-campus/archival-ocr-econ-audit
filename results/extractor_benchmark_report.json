@@ -1,0 +1,36 @@
+{
+  "status": "BENCHMARK_COMPLETE",
+  "gold_validation": {
+    "total_slots": 100,
+    "completed_rows": 100,
+    "illegible_marked": 0,
+    "incomplete_slots": 0,
+    "ready_for_benchmark": true
+  },
+  "extractors": {
+    "fraser_legacy_naive_strict": {
+      "rows_pred": 100,
+      "row_alignment_f1": 1.0,
+      "exact_cell_acc": 0.666,
+      "numeric_acc_within_tol": 0.61,
+      "cer": 0.4114,
+      "confusion_counts": {
+        "length_mismatch": 287,
+        "other_sub": 47
+      },
+      "invariant_flag_count": 58
+    },
+    "fraser_legacy_naive_norm": {
+      "rows_pred": 100,
+      "row_alignment_f1": 1.0,
+      "exact_cell_acc": 0.666,
+      "numeric_acc_within_tol": 0.61,
+      "cer": 0.4114,
+      "confusion_counts": {
+        "length_mismatch": 287,
+        "other_sub": 47
+      },
+      "invariant_flag_count": 58
+    }
+  }
+}
