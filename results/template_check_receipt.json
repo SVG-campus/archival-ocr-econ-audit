@@ -1,0 +1,12 @@
+{
+  "status": "AWAITING_HUMAN_GOLD_TRANSCRIPTION",
+  "gold_file": "data\\gold_sample_template.json",
+  "validation": {
+    "total_slots": 100,
+    "completed_rows": 0,
+    "illegible_marked": 0,
+    "incomplete_slots": 100,
+    "ready_for_benchmark": false
+  },
+  "note": "No fabricated rows scored. Fill >= 50 rows in data/gold_sample.json using docs/TRANSCRIPTION_GUIDE.md."
+}
