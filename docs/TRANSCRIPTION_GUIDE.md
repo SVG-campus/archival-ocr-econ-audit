@@ -9,18 +9,20 @@
 
 All sources below are U.S. public-domain government documents hosted on **FRASER (Federal Reserve Bank of St. Louis)** and **U.S. Department of Labor (DOL)**:
 
-1. **Primary Starter Source (Easiest, Cleanest Print — 1942–1958):**
-   - *State Minimum-Wage Laws and Orders*, U.S. Women's Bureau Bulletin No. 267 (1958):
-     `https://fraser.stlouisfed.org/title/5536`
-   - Pick **one summary table** showing `State | Occupation/Industry | Year/Effective Date | Minimum Wage Rate` and transcribe **35–40 rows**.
+1. **Primary Starter Source (Easiest, Cleanest Print — 1942–1963, Revised Jan. 1, 1963):**
+   - *State Minimum-Wage Laws and Orders, July 1, 1942, to January 1, 1963: Part II — Analysis of Rates and Coverage*, U.S. Women's Bureau Bulletin No. 267 (Revised):
+     `https://fraser.stlouisfed.org/title/state-minimum-wage-laws-orders-5536/state-minimum-wage-laws-orders-july-1-1942-january-1-1963-part-ii-analysis-rates-coverage-539717`
+   - Local filename: `b0267-2-rev_dolwb_1963.pdf` (115 pages).
+   - **Exact pages to transcribe (35 rows):** Start at **`ANALYSIS OF STATE MINIMUM-WAGE RATES AND COVERAGE`**, **PDF p. 10** (Alaska, Arizona), **PDF p. 12** (Arkansas, California), and **PDF p. 44** (New Jersey — Beauty Culture, Laundry, Mercantile!).
 2. **Post-WWII Comparison Source (1942–1949):**
    - *State Minimum-Wage Laws and Orders: July 1, 1942–January 1, 1949*, U.S. Women's Bureau Bulletin No. 227:
-     `https://fraser.stlouisfed.org/title/5443`
-   - Transcribe **30–35 rows** (great stress test for older fonts and fraction/cents formatting like `35¢` vs `$0.35`).
-3. **Pre-WWII Hard-Scan Source (up to 1939):**
+     `https://fraser.stlouisfed.org/title/5498` *(corrected from earlier `5443`, which pointed to Bulletin No. 170!)*
+   - Transcribe **35 rows** from the `ANALYSIS OF STATE MINIMUM-WAGE ORDERS` table (same Women's Bureau format).
+3. **Pre-WWII Hard-Scan Source (to 1939):**
    - *State Minimum-Wage Laws and Orders: An Analysis*, U.S. Women's Bureau Bulletin No. 167 (1939):
      `https://fraser.stlouisfed.org/title/5440/item/539639`
-   - Transcribe **30 rows** (smudges, rotated headers, footnotes — ideal for measuring real CER and `0/O` or `1/l` confusions!).
+   - Local filename: `b0167_dolwb_1939.pdf` (45 pages).
+   - **Exact pages to transcribe (30 rows):** **`ANALYSIS OF STATE MINIMUM-WAGE ORDERS`**, **PDF p. 9 (printed p. 3)** (Arizona, Arkansas, California) and **PDF p. 25 (printed p. 19)** (New Jersey, New York). Rotate PDF 90° clockwise to read comfortably; **do NOT copy from `b0167_dolwb_1939.txt`** (its legacy OCR drops entire rate columns!).
 4. **Modern Cross-Check Reference (Post-1968):**
    - DOL *Changes in Basic Minimum Wages in Non-Farm Employment Under State Law (1968–2024)*:
      `https://www.dol.gov/agencies/whd/state/minimum-wage/history`
