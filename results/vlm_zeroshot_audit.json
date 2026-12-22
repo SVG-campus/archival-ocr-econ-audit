@@ -1,0 +1,30 @@
+{
+  "engine": "Zero-Shot VLM (Qwen/Qwen2.5-VL-7B-Instruct)",
+  "total_pred_rows": 102,
+  "valid_numeric_pred_rows": 93,
+  "bag_of_rates_true_positives": 60,
+  "bag_of_rates_precision": 0.6452,
+  "bag_of_rates_recall": 0.6,
+  "bag_of_rates_f1": 0.6218,
+  "reading_order_min_wage_acc": 0.31,
+  "fractional_cent_hits": "4/9",
+  "fractional_cent_recall": 0.4444,
+  "by_bulletin": {
+    "WB-267": {
+      "n": 35,
+      "bag_tp_recall": 0.7143,
+      "frac_hits": "0/1"
+    },
+    "WB-227": {
+      "n": 35,
+      "bag_tp_recall": 0.4286,
+      "frac_hits": "2/5"
+    },
+    "WB-167": {
+      "n": 30,
+      "bag_tp_recall": 0.6667,
+      "frac_hits": "2/3"
+    }
+  },
+  "wall_sec": 315.24
+}

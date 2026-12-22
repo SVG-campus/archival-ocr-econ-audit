@@ -1,0 +1,53 @@
+{
+  "benchmark": "3-Way Archival Economics OCR vs. Zero-Shot VLM (100 Human-Verified Gold Rows)",
+  "fraser_legacy_ocr": {
+    "bag_f1": 0.4751,
+    "bag_recall": 0.43,
+    "bag_precision": 0.5309,
+    "reading_order_mw_acc": 0.25,
+    "frac_recall": 0.0,
+    "frac_hits": "0/9"
+  },
+  "tesseract5_psm6": {
+    "bag_f1": 0.2486,
+    "bag_recall": 0.22,
+    "bag_precision": 0.2857,
+    "reading_order_mw_acc": 0.22,
+    "frac_recall": 0.0,
+    "frac_hits": "0/9"
+  },
+  "tesseract5_psm4": {
+    "bag_f1": 0.2692,
+    "bag_recall": 0.21,
+    "bag_precision": 0.375,
+    "reading_order_mw_acc": 0.21,
+    "frac_recall": 0.0,
+    "frac_hits": "0/9"
+  },
+  "qwen25_vl_7b_strict": {
+    "bag_f1": 0.6218,
+    "bag_recall": 0.6,
+    "bag_precision": 0.6452,
+    "reading_order_mw_acc": 0.31,
+    "frac_recall": 0.4444,
+    "frac_hits": "4/9"
+  },
+  "qwen25_vl_7b_unit_repaired": {
+    "engine": "Zero-Shot Qwen2.5-VL-7B + Det. Unit Repair",
+    "valid_numeric_pred_rows": 97,
+    "bag_of_rates_true_positives": 69,
+    "bag_of_rates_precision": 0.7113,
+    "bag_of_rates_recall": 0.69,
+    "bag_of_rates_f1": 0.7005,
+    "reading_order_min_wage_acc": 0.51,
+    "fractional_cent_hits": "5/9",
+    "fractional_cent_recall": 0.5556
+  },
+  "runpod_cost_usd_approx": 0.1176,
+  "honest_failure_notes": [
+    "WB-227 p.14 truncated at max_new_tokens=1600 (0 parsed rows; overtime lines leaked into JSON).",
+    "Qwen2.5-VL misread $25.20 as $25.30 (WB-267 p.11) and 48\u00be\u00a2 as 49\u00bc\u00a2 (WB-227 p.29).",
+    "Qwen2.5-VL mislabeled NH Beautician No. 5 as 'New Jersey' (WB-167 p.25) and 'National' (WB-267 p.45).",
+    "All numeric results strictly C2 (single-annotator gold until 15-row blind CER_human audit completes)."
+  ]
+}

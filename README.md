@@ -1,48 +1,36 @@
 # archival-ocr-econ-audit
 
-> **Archival Economic History & OCR/VLM Audit Suite (Dell 2025 *JEL* Style)** | **Status:** **100 / 100 Human-Verified Gold Benchmark Complete (`C2`)**
+> **Archival Economic History & OCR/VLM Audit Suite (Dell 2025 *JEL* Style)** | **Status:** **100/100 Human Gold + 3-Way Benchmark Complete (`FRASER` vs. `Tesseract 5.4` vs. `Zero-Shot Qwen2.5-VL-7B`, `C2`)**
 
-Auditable evaluation harness comparing **FRASER legacy `.txt` OCR** (and ready for Tesseract, PaddleOCR, or Vision-LLM JSON predictions) against a **100-row human-transcribed gold standard** of historical U.S. Department of Labor Women's Bureau minimum-wage tables (`1915–1963`).
+Apples-to-apples evaluation harness comparing **FRASER legacy `.txt` OCR**, **local Tesseract 5.4.0 (`--psm 6` / `--psm 4`)**, and **zero-shot `Qwen/Qwen2.5-VL-7B-Instruct`** (bf16 on RunPod RTX 4090, `$0.12` total GPU cost, zero gold peeking) against a **100-row human-transcribed gold standard** of historical U.S. DOL Women's Bureau minimum-wage tables (`1915–1963`).
 
-## Headline Empirical Results (100 Human-Verified Gold Rows)
+## 3-Way Headline Benchmark (100 Human-Verified Gold Rows)
 
-| Bulletin (Scan Type) | Gold Rows ($n$) | Page Recall: All Rates | Page Recall: Non-Fractional | Page Recall: Fractional Cents | Naive Reading-Order `min_wage` Acc. |
+| Extraction Engine | Bag-of-Rates Precision | Bag-of-Rates Recall | Bag-of-Rates F1 | Reading-Order `min_wage` Acc. | Fractional Cents (`n = 9`) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **WB-267** (1963, upright) | 35 | **97.1%** (34/35) | **100.0%** (34/34) | **0.0%** (0/1) | **45.7%** (16/35) |
-| **WB-227** (1949, sideways) | 35 | **48.6%** (17/35) | **56.7%** (17/30) | **0.0%** (0/5) | **17.1%** (6/35) |
-| **WB-167** (1939, hard sideways) | 30 | **53.3%** (16/30) | **59.3%** (16/27) | **0.0%** (0/3) | **10.0%** (3/30) |
-| **Overall** | **100** | **67.0%** (67/100) | **73.6%** (67/91) | **0.0%** (0/9) | **25.0%** (25/100) |
+| **Tesseract 5.4.0 (`--psm 6`)** | `28.6%` | `22.0%` | **`24.9%`** | `22.0%` | **`0/9` (`0.0%`)** |
+| **Tesseract 5.4.0 (`--psm 4`)** | `37.5%` | `21.0%` | **`26.9%`** | `21.0%` | **`0/9` (`0.0%`)** |
+| **FRASER Legacy `.txt` OCR** | `53.1%` | `43.0%` | **`47.5%`** | `25.0%` | **`0/9` (`0.0%`)** |
+| **Zero-Shot `Qwen2.5-VL-7B` (raw JSON)** | `64.5%` | `60.0%` | **`62.2%`** | `31.0%` | **`4/9` (`44.4%`)** |
+| **Zero-Shot `Qwen2.5-VL-7B` (+ det. unit repair)** | **`71.1%`** | **`69.0%`** | **`70.05%`** | **`51.0%`** | **`5/9` (`55.6%`)** |
 
-- **Bag-of-rates page-level extraction (ignoring row order, naive regex):** Recall **43.0%**, Precision **53.1%**, F1 **0.475** (`43/100` TP across `81` extracted rate tokens).
-- **Combined `benchmark_extractors.py` reading-order report:** `exact_cell_acc = 0.666`, `numeric_acc_within_tol = 0.610` *(transparently decomposed: `year` page-presence = `97/100`, `min_wage` alone = `25/100`!)*, `CER = 0.4114`, `58` invariant flags.
-- **Verbatim FRASER legacy OCR corruption specimens (observed on exact form-feed pages):**
-  - `WB-267` p. 11 (AZ Row 14, *only miss in upright 1963*): `52½ cents an hour` → `"52*^ cents an hour."`
-  - `WB-227` p. 29 (NJ Rows 50–55): `32½¢`, `48¾¢`, `67½¢` → dropped/mangled (`0/3` survived).
-  - `WB-227` p. 13 (AZ Rows 36–49): `14/14` rate lines dropped in sideways table output.
-  - `WB-167` p. 25 (NH No. 4): ink-smudged year `May 1, 1937` → `'133"'`; `10¼ a day; Do.³¹` → `"10K a day; Do.3i"`.
-  - `WB-167` p. 25 (NH No. 5): `31¼¢`, `25¢`, `$3/wk` → entire wage column vanished silently.
-  - `WB-167` p. 9 (CA No. 5a): `Hours` & `Minimum-wage rates` headers swapped and Arkansas rows interleaved inside California.
+*Note on deterministic unit repair:* divides `min_wage >= 1` by `100` whenever `raw_printed_rate` says `"cents"` and drops rows whose `raw_printed_rate` contains explicit overtime/ratio strings (`"1 1/2 times"`, `"double"`, `"pro rata"`, `"90 percent"`, `"50 percent"`) — **zero gold peeking**.
 
+## Key Empirical Findings & Honest Failure Specimens
+- **Traditional OCR fails 100% of fractional-cent minimum wages (`0/9`):** FRASER legacy OCR turns `52½¢` into `"52*^ cents"`, smudged year `May 1, 1937` into `'133"'`, `10¼ a day` into `"10K a day"`, drops `14/14` AZ/AR rates on `WB-227 p. 13`, and scrambles `CA No. 5a` headers.
+- **Rotation helps Tesseract 5.4.0 on the oldest scan:** on upright-rotated `WB-167` (1939), Tesseract 5 hits `66.7%` page recall (beating FRASER's `53.3%`, even recovering `25 cents an hour` on NH No. 3!), while vertical table rules/dot-leaders hurt `WB-267` (`31–40%` vs. FRASER `97.1%`).
+- **Zero-shot `Qwen2.5-VL-7B` dominates — but still requires auditing:**
+  - `WB-227 p. 14` truncated at `max_new_tokens=1600` (`0` parsed rows; overtime formulas leaked into JSON).
+  - Read `$25.20` as `$25.30` (`WB-267 p. 11`) and `48¾¢` as `49¼¢` (`WB-227 p. 29`).
+  - Mislabeled `NH Beautician No. 5` as `"New Jersey"` (`WB-167 p. 25`) and emitted `"National"` (`WB-267 p. 45`).
+
+![3-Way OCR vs Zero-Shot VLM Benchmark](figures/fig3_3way_ocr_vs_vlm_benchmark.png)
 ![FRASER Legacy OCR Recall by Bulletin](figures/fig1_fraser_ocr_recall_by_bulletin.png)
 ![100-Row Gold Corpus & Failure Specimens](figures/fig2_gold_corpus_and_failure_taxonomy.png)
 
-## Claim Ceiling & Limitations (`C2`)
-- **Supported claim ceiling: `C2`** — direct empirical audit of public-domain FRASER legacy `.txt` OCR against `100` human-verified rows transcribed directly from scanned PDF images (never copied from `.txt`!).
-- **Recommended next polish for journal submission:** blind double-entry re-transcription of `15` random rows (`5` per bulletin) to measure `CER_human`, plus plugging Tesseract / PaddleOCR / Vision-LLM JSON predictions into `code/benchmark_extractors.py`.
-- **Cross-bulletin note:** Arkansas 1915 statutory rates appear in all three bulletins (`WB-267`, `WB-227`, `WB-167`), so `check_econ_invariants` flags the cross-document duplicate key (`row_id=77` vs earlier bulletins) as expected.
-
-## Verified Checks & Key Files
-- **`pytest -v`:** **`6/6` passed (`1.19s`)** on Python 3.12 / `pytest 9.1.1`.
-- `data/gold_sample.json` — **100/100 human-verified rows** (AK, AZ, AR, CA, NH, NJ; effective years `1915–1963`).
-- `code/audit_fraser_legacy_ocr.py` — Exact form-feed-matched 1-to-1 FRASER `.txt` page auditor (reads raw FRASER `.txt` from `--txt-dir`; no large raw dumps committed).
-- `code/benchmark_extractors.py` + `code/ocr_audit.py` — Multi-extractor evaluation harness.
-- `code/generate_ocr_figures.py` — Reproduces `figures/fig1_*.png` and `figures/fig2_*.png`.
-- `results/fraser_legacy_ocr_100row_audit.json` & `results/extractor_benchmark_report.json` — Full machine-readable receipts.
-- `docs/TRANSCRIPTION_GUIDE.md`, `docs/WORD_BY_WORD_TRANSCRIPTION_WALKTHROUGH.md`, `docs/archival_ocr_methodology_KaTeX.pdf` — Guides & KaTeX methodology sheet.
-
-## Reproduce
-```bash
-pytest -v
-python code/audit_fraser_legacy_ocr.py --gold data/gold_sample.json --txt-dir /path/to/fraser_txt
-python code/generate_ocr_figures.py
-```
+## Verified Checks & Claim Ceiling (`C2`)
+- **Claim ceiling:** **`C2`** — direct observed audit across public-domain FRASER PDFs (single-annotator human gold; blind 15-row double-entry `CER_human` worksheet ready in `docs/BLIND_15ROW_REAUDIT_SHEET.md`).
+- **`pytest -v`:** **`6/6` passed (`1.19s`)**.
+- **RunPod zero-idle receipt:** `results/runpod_vlm_zeroshot_receipt.json` (RTX 4090 SECURE, `365.62s`, `\$0.1176` spent, `active_pods = 0, spend_hr = 0.0`).
+- **Key scripts:** `code/audit_fraser_legacy_ocr.py`, `code/score_tesseract_and_vlm.py`, `code/vlm_zeroshot_worker.py`, `code/runpod_vlm_zeroshot_launcher.py`, `code/build_3way_comparison.py`.
+- **KaTeX Report PDF:** [`docs/archival_ocr_methodology_KaTeX.pdf`](docs/archival_ocr_methodology_KaTeX.pdf) (2-page FRASER audit; `fig3` + `three_way_benchmark_summary.json` live in repo).

@@ -1,0 +1,31 @@
+{
+  "engine": "Tesseract 5.4.0 (--psm 4)",
+  "page_rate_recall": 0.45,
+  "page_rate_hits": 45,
+  "fractional_cent_hits": "0/9",
+  "fractional_cent_recall": 0.0,
+  "reading_order_min_wage_acc": 0.21,
+  "bag_of_rates_precision": 0.375,
+  "bag_of_rates_recall": 0.21,
+  "bag_of_rates_f1": 0.2692,
+  "by_bulletin": {
+    "WB-267": {
+      "n": 35,
+      "recall": 0.3143,
+      "nonfrac_recall": 0.3235,
+      "frac_hits": "0/1"
+    },
+    "WB-227": {
+      "n": 35,
+      "recall": 0.4,
+      "nonfrac_recall": 0.4667,
+      "frac_hits": "0/5"
+    },
+    "WB-167": {
+      "n": 30,
+      "recall": 0.6667,
+      "nonfrac_recall": 0.7407,
+      "frac_hits": "0/3"
+    }
+  }
+}

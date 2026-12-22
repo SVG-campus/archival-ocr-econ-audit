@@ -1,0 +1,1119 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "mode": "zero-shot (no examples, no gold_sample.json)",
+  "total_wall_sec": 315.24,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "total_rows_extracted": 102,
+  "per_page": [
+    {
+      "source_doc": "WB-267",
+      "page": "10",
+      "file": "wb267_p010_ak_az.png",
+      "n_parsed": 2,
+      "sec": 5.65,
+      "raw_reply": "```json\n[\n    {\n        \"state\": \"ALASKA\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.65\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.65 an hour\",\n        \"occupation_or_coverage\": \"All employees\"\n    },\n    {\n        \"state\": \"ALASKA\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.75\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.75 an hour\",\n        \"occupation_or_coverage\": \"All employees\"\n    }\n]\n```"
+    },
+    {
+      "source_doc": "WB-267",
+      "page": "11",
+      "file": "wb267_p011_az.png",
+      "n_parsed": 12,
+      "sec": 24.57,
+      "raw_reply": "```json\n[\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"21.60\",\n        \"rate_unit\": \"week\",\n        \"raw_printed_rate\": \"$21.60 a week\",\n        \"occupation_or_coverage\": \"Drycleaning\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"60\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"60 cents an hour\",\n        \"occupation_or_coverage\": \"Drycleaning\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"18.72\",\n        \"rate_unit\": \"week\",\n        \"raw_printed_rate\": \"$18.72 a week\",\n        \"occupation_or_coverage\": \"Laundry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"52\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"52 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"66\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"66 cents an hour\",\n        \"occupation_or_coverage\": \"Drycleaning\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"57\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"57 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"26.40\",\n        \"rate_unit\": \"week\",\n        \"raw_printed_rate\": \"$26.40 a week\",\n        \"occupation_or_coverage\": \"Retail Trades Industry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"24\",\n        \"rate_unit\": \"week\",\n        \"raw_printed_rate\": \"$24 a week\",\n        \"occupation_or_coverage\": \"Retail Trades Industry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"25.30\",\n        \"rate_unit\": \"week\",\n        \"raw_printed_rate\": \"$25.30 a week\",\n        \"occupation_or_coverage\": \"Retail Trades Industry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"55\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"55 cents an hour\",\n        \"occupation_or_coverage\": \"Retail Trades Industry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Retail Trades Industry\"\n    },\n    {\n        \"state\": \"Arizona\",\n        \"year\": \"1948\",\n        \"min_wage\": \"52.5\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"52\u00bd cents an hour\",\n        \"occupation_or_coverage\": \"Retail Trades Industry\"\n    }\n]\n```"
+    },
+    {
+      "source_doc": "WB-267",
+      "page": "12",
+      "file": "wb267_p012_ar_ca.png",
+      "n_parsed": 2,
+      "sec": 5.06,
+      "raw_reply": "```json\n[\n    {\n        \"state\": \"ARKANSAS\",\n        \"year\": \"1955\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"$1.25 a day\",\n        \"occupation_or_coverage\": \"Manufacturing, mechanical, or mercantile establishment\"\n    },\n    {\n        \"state\": \"ARKANSAS\",\n        \"year\": \"1955\",\n        \"min_wage\": \"1\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"$1 a day\",\n        \"occupation_or_coverage\": \"Females: Inexperienced (6 months)\"\n    }\n]\n```"
+    },
+    {
+      "source_doc": "WB-267",
+      "page": "44",
+      "file": "wb267_p044_nj.png",
+      "n_parsed": 12,
+      "sec": 31.69,
+      "raw_reply": "```json\n[\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.25 an hour\",\n        \"occupation_or_coverage\": \"Operators\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.25 an hour\",\n        \"occupation_or_coverage\": \"Women and minors: 1\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.25 an hour\",\n        \"occupation_or_coverage\": \"Other beauty culture occupations\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.25 an hour\",\n        \"occupation_or_coverage\": \"Maids, cleaning women, porters or shoeshine boys\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.25 an hour\",\n        \"occupation_or_coverage\": \"On senior student or temporary worker\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1\u00bd times the regular rate\",\n        \"occupation_or_coverage\": \"Overtime: Exempt from overtime provision: Employees in a bona fide managerial, executive, or supervisory capacity on a salary basis of $80 or more a week.\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.15\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.15 an hour\",\n        \"occupation_or_coverage\": \"Women and minors: 1\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.20\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.20 an hour\",\n        \"occupation_or_coverage\": \"Until May 1, 1963\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.20\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.20 an hour\",\n        \"occupation_or_coverage\": \"Between May 1, 1963 and December 3, 1963\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"$1.25 an hour\",\n        \"occupation_or_coverage\": \"December 3, 1963\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.20\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"5 cents an hour less than basic minimum wage.\",\n        \"occupation_or_coverage\": \"Learners (beginners for first 4 weeks of employment with an employer)\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1963\",\n        \"min_wage\": \"1.25\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1\u00bd times regular hourly rate\",\n        \"occupation_or_coverage\": \"Overtime: Exempt from overtime provision: Employees in a bona fide managerial, executive or executive employees on a salary basis of $75 or more a week.\"\n    }\n]\n```"
+    },
+    {
+      "source_doc": "WB-267",
+      "page": "45",
+      "file": "wb267_p045_nj_merc.png",
+      "n_parsed": 14,
+      "sec": 30.46,
+      "raw_reply": "```json\n[\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"1.00\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"$1 an hour\", \"occupation_or_coverage\": \"Women and minors\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.85\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"85 cents an hour\", \"occupation_or_coverage\": \"Students under 21 years\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.85\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"85 cents an hour\", \"occupation_or_coverage\": \"Learners (new employees first 180 days of employment by employer)\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"1.65\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"1\u00bd times the regular hourly rate\", \"occupation_or_coverage\": \"Persons with hourly rate in excess of $2\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"1.00\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"$1 an hour (less than 2 meals a day)\", \"occupation_or_coverage\": \"Nonservice (except those serving persons in automobiles)\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.87\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"87 cents an hour (2 or more meals a day)\", \"occupation_or_coverage\": \"Nonservice (serving persons in automobiles)\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.84\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"84 cents an hour (full board and lodging)\", \"occupation_or_coverage\": \"Nonservice (serving persons in automobiles)\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.80\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"80 cents an hour (less than 2 meals a day)\", \"occupation_or_coverage\": \"Service employees\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.67\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"67 cents an hour (2 or more meals a day)\", \"occupation_or_coverage\": \"Service employees\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.66\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"66 cents an hour (less than 2 meals a day)\", \"occupation_or_coverage\": \"Service employees\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.53\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"53 cents an hour (2 or more meals a day)\", \"occupation_or_coverage\": \"Service employees\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.50\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"50 cents an hour (full board and lodging)\", \"occupation_or_coverage\": \"Service employees\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"1.65\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"1\u00bd times the regular hourly rate\", \"occupation_or_coverage\": \"Service employees\"},\n    {\"state\": \"National\", \"year\": \"1956\", \"min_wage\": \"0.50\", \"rate_unit\": \"day\", \"raw_printed_rate\": \"50 cents a day in addition to wages otherwise earned\", \"occupation_or_coverage\": \"Service employees\"}\n]\n```"
+    },
+    {
+      "source_doc": "WB-227",
+      "page": "13",
+      "file": "wb227_pdf_p13.png",
+      "n_parsed": 8,
+      "sec": 16.63,
+      "raw_reply": "```json\n[\n    {\"state\": \"Arizona\", \"year\": \"1948\", \"min_wage\": \"16.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$16 a week\", \"occupation_or_coverage\": \"Retail\"},\n    {\"state\": \"Arizona\", \"year\": \"1948\", \"min_wage\": \"12.50\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$12.50 a week\", \"occupation_or_coverage\": \"Inexperienced: First 6 months\"},\n    {\"state\": \"Arizona\", \"year\": \"1948\", \"min_wage\": \"14.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$14 a week\", \"occupation_or_coverage\": \"Inexperienced: Second 6 months\"},\n    {\"state\": \"Arizona\", \"year\": \"1948\", \"min_wage\": \"18.72\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$18.72 a week\", \"occupation_or_coverage\": \"Experienced: In laundry industry\"},\n    {\"state\": \"Arizona\", \"year\": \"1948\", \"min_wage\": \"57.00\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"57 cents an hour\", \"occupation_or_coverage\": \"Part time.\"},\n    {\"state\": \"Arizona\", \"year\": \"1948\", \"min_wage\": \"66.00\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"66 cents an hour\", \"occupation_or_coverage\": \"Inexperienced and apprentices (3 months)\"},\n    {\"state\": \"Arkansas\", \"year\": \"1915\", \"min_wage\": \"1.25\", \"rate_unit\": \"day\", \"raw_printed_rate\": \"$1.25 a day\", \"occupation_or_coverage\": \"Females: Experienced\"},\n    {\"state\": \"Arkansas\", \"year\": \"1915\", \"min_wage\": \"1.00\", \"rate_unit\": \"day\", \"raw_printed_rate\": \"$1 a day\", \"occupation_or_coverage\": \"Inexperienced (6 months)\"}\n]\n```"
+    },
+    {
+      "source_doc": "WB-227",
+      "page": "14",
+      "file": "wb227_pdf_p14.png",
+      "n_parsed": 0,
+      "sec": 53.21,
+      "raw_reply": "```json\n[\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"65 cents an hour\",\n        \"occupation_or_coverage\": \"Women and minors: Experienced\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Inexperienced: Women over 18 in skilled or semi-skilled occupations (200 hours)\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"65 cents a day in addition to minimum wage\",\n        \"occupation_or_coverage\": \"If employee works a split shift.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"65 cents an hour\",\n        \"occupation_or_coverage\": \"Women and minors\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Minors under 18\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"65 cents a day in addition to the minimum wage\",\n        \"occupation_or_coverage\": \"If employee works a split shift.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"65 cents an hour\",\n        \"occupation_or_coverage\": \"Women and minors\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Minors under 18\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times employee's regular rate\",\n        \"occupation_or_coverage\": \"Women 18 and over when overtime is permitted by hour law.\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"1.30\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"1 1/2 times"
+    },
+    {
+      "source_doc": "WB-227",
+      "page": "15",
+      "file": "wb227_pdf_p15.png",
+      "n_parsed": 9,
+      "sec": 21.94,
+      "raw_reply": "[\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"65 cents an hour\",\n        \"occupation_or_coverage\": \"Women and minors: Experienced\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Inexperienced: Women over 18 in skilled or semi-skilled occupations (200 hours)\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"65 cents a day in addition to the minimum wage\",\n        \"occupation_or_coverage\": \"If employee works a split shift\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"65 cents an hour\",\n        \"occupation_or_coverage\": \"Women and minors\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Minors under 18\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"65 cents a day in addition to the minimum wage\",\n        \"occupation_or_coverage\": \"If employee works a split shift\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"65 cents an hour\",\n        \"occupation_or_coverage\": \"Women and minors: Experienced\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Inexperienced: Women over 18 in skilled or semi-skilled occupations (200 hours)\"\n    },\n    {\n        \"state\": \"California\",\n        \"year\": \"1947\",\n        \"min_wage\": \"0.65\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"65 cents a day in addition to the minimum wage\",\n        \"occupation_or_coverage\": \"If employee works a split shift\"\n    }\n]"
+    },
+    {
+      "source_doc": "WB-227",
+      "page": "29",
+      "file": "wb227_pdf_p29_nj.png",
+      "n_parsed": 14,
+      "sec": 32.55,
+      "raw_reply": "```json\n[\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1943\",\n        \"min_wage\": \"0.325\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"32\u00bd cents an hour\",\n        \"occupation_or_coverage\": \"Beauty culture\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1943\",\n        \"min_wage\": \"0.35\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"35\u00bd cents an hour\",\n        \"occupation_or_coverage\": \"Restaurant\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1943\",\n        \"min_wage\": \"0.49\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"49\u00bc cents an hour\",\n        \"occupation_or_coverage\": \"Restaurant\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.45\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"45 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.48\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"48 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.675\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"67\u00bd cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.45\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"45 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.45\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"45 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.22\",\n        \"rate_unit\": \"week\",\n        \"raw_printed_rate\": \"$2.2 a week\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.45\",\n        \"rate_unit\": \"hour\",\n        \"raw_printed_rate\": \"45 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.22\",\n        \"rate_unit\": \"week\",\n        \"raw_printed_rate\": \"$2.2 a week\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    },\n    {\n        \"state\": \"New Jersey\",\n        \"year\": \"1940\",\n        \"min_wage\": \"0.50\",\n        \"rate_unit\": \"day\",\n        \"raw_printed_rate\": \"50 cents an hour\",\n        \"occupation_or_coverage\": \"Laundry and cleaning and dyeing\"\n    }\n]\n```"
+    },
+    {
+      "source_doc": "WB-167",
+      "page": "9",
+      "file": "wb167_pdf_p09_printed_p3.png",
+      "n_parsed": 16,
+      "sec": 31.15,
+      "raw_reply": "```json\n[\n    {\"state\": \"Arizona\", \"year\": \"1938\", \"min_wage\": \"16.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$16 a week\", \"occupation_or_coverage\": \"Retail\"},\n    {\"state\": \"Arizona\", \"year\": \"1938\", \"min_wage\": \"0.35\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"35 cents an hour\", \"occupation_or_coverage\": \"Retail\"},\n    {\"state\": \"Arizona\", \"year\": \"1938\", \"min_wage\": \"12.50\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$12.50 a week\", \"occupation_or_coverage\": \"Retail\"},\n    {\"state\": \"Arizona\", \"year\": \"1938\", \"min_wage\": \"0.275\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"27\u00bd cents an hour\", \"occupation_or_coverage\": \"Retail\"},\n    {\"state\": \"Arizona\", \"year\": \"1938\", \"min_wage\": \"14.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$14 a week\", \"occupation_or_coverage\": \"Retail\"},\n    {\"state\": \"Arizona\", \"year\": \"1938\", \"min_wage\": \"0.30\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"30 cents an hour\", \"occupation_or_coverage\": \"Retail\"},\n    {\"state\": \"Arkansas\", \"year\": \"1915\", \"min_wage\": \"1.25\", \"rate_unit\": \"day\", \"raw_printed_rate\": \"$1.25 a day\", \"occupation_or_coverage\": \"Manufacturing\"},\n    {\"state\": \"Arkansas\", \"year\": \"1915\", \"min_wage\": \"1.00\", \"rate_unit\": \"day\", \"raw_printed_rate\": \"$1 a day\", \"occupation_or_coverage\": \"Manufacturing\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"16.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$16 a week\", \"occupation_or_coverage\": \"Mercantile\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"12.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$12 a week\", \"occupation_or_coverage\": \"Mercantile\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"10.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$10 a week\", \"occupation_or_coverage\": \"Mercantile\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"11.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$11 a week\", \"occupation_or_coverage\": \"Mercantile\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"12.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$12 a week\", \"occupation_or_coverage\": \"Mercantile\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"14.00\", \"rate_unit\": \"week\", \"raw_printed_rate\": \"$14 a week\", \"occupation_or_coverage\": \"Mercantile\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"0.40\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"40 cents an hour\", \"occupation_or_coverage\": \"Mercantile\"},\n    {\"state\": \"California\", \"year\": \"1923\", \"min_wage\": \"0.30\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"30 cents an hour\", \"occupation_or_coverage\": \"Mercantile\"}\n]\n```"
+    },
+    {
+      "source_doc": "WB-167",
+      "page": "25",
+      "file": "wb167_pdf_p25_nj.png",
+      "n_parsed": 13,
+      "sec": 30.17,
+      "raw_reply": "```json\n[\n    {\"state\": \"New Jersey\", \"year\": \"1937\", \"min_wage\": \"0.25\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"20 cents an hour\", \"occupation_or_coverage\": \"women's house dresses\"},\n    {\"state\": \"New Jersey\", \"year\": \"1937\", \"min_wage\": \"0.15\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"15 cents an hour\", \"occupation_or_coverage\": \"inexperienced (6 months)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.25\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"25 cents an hour\", \"occupation_or_coverage\": \"licensed operators and hairdressers (less than 1 year)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.3125\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"31 1/4 cents an hour\", \"occupation_or_coverage\": \"licensed hairdressers\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.25\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"25 cents an hour\", \"occupation_or_coverage\": \"students working on customers\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.1325\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"33 cents an hour\", \"occupation_or_coverage\": \"Zone A (Bergen, Essex, Hudson, Middlesex, Morris, Passaic, and Union Counties)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.1325\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"33 cents an hour\", \"occupation_or_coverage\": \"Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.12\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"30 cents an hour\", \"occupation_or_coverage\": \"Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.104\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"26 cents an hour\", \"occupation_or_coverage\": \"Suburban zone (Cape May, Cumberland, Hunterdon, Salem, Sussex, Warren)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.1325\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"33 cents an hour\", \"occupation_or_coverage\": \"Zone A (Bergen, Essex, Hudson, Middlesex, Morris, Passaic, and Union Counties)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.1325\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"33 cents an hour\", \"occupation_or_coverage\": \"Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.12\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"30 cents an hour\", \"occupation_or_coverage\": \"Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)\"},\n    {\"state\": \"New Jersey\", \"year\": \"1938\", \"min_wage\": \"0.104\", \"rate_unit\": \"hour\", \"raw_printed_rate\": \"26 cents an hour\", \"occupation_or_coverage\": \"Suburban zone (Cape May, Cumberland, Hunterdon, Salem, Sussex, Warren)\"}\n]\n```"
+    }
+  ],
+  "rows": [
+    {
+      "state": "ALASKA",
+      "year": "1963",
+      "min_wage": "1.65",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.65 an hour",
+      "occupation_or_coverage": "All employees",
+      "source_doc": "WB-267",
+      "page": "10"
+    },
+    {
+      "state": "ALASKA",
+      "year": "1963",
+      "min_wage": "1.75",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.75 an hour",
+      "occupation_or_coverage": "All employees",
+      "source_doc": "WB-267",
+      "page": "10"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "21.60",
+      "rate_unit": "week",
+      "raw_printed_rate": "$21.60 a week",
+      "occupation_or_coverage": "Drycleaning",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "60",
+      "rate_unit": "hour",
+      "raw_printed_rate": "60 cents an hour",
+      "occupation_or_coverage": "Drycleaning",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "18.72",
+      "rate_unit": "week",
+      "raw_printed_rate": "$18.72 a week",
+      "occupation_or_coverage": "Laundry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "52",
+      "rate_unit": "hour",
+      "raw_printed_rate": "52 cents an hour",
+      "occupation_or_coverage": "Laundry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "66",
+      "rate_unit": "hour",
+      "raw_printed_rate": "66 cents an hour",
+      "occupation_or_coverage": "Drycleaning",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "57",
+      "rate_unit": "hour",
+      "raw_printed_rate": "57 cents an hour",
+      "occupation_or_coverage": "Laundry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "26.40",
+      "rate_unit": "week",
+      "raw_printed_rate": "$26.40 a week",
+      "occupation_or_coverage": "Retail Trades Industry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "24",
+      "rate_unit": "week",
+      "raw_printed_rate": "$24 a week",
+      "occupation_or_coverage": "Retail Trades Industry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "25.30",
+      "rate_unit": "week",
+      "raw_printed_rate": "$25.30 a week",
+      "occupation_or_coverage": "Retail Trades Industry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "55",
+      "rate_unit": "hour",
+      "raw_printed_rate": "55 cents an hour",
+      "occupation_or_coverage": "Retail Trades Industry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "50",
+      "rate_unit": "hour",
+      "raw_printed_rate": "50 cents an hour",
+      "occupation_or_coverage": "Retail Trades Industry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "52.5",
+      "rate_unit": "hour",
+      "raw_printed_rate": "52\u00bd cents an hour",
+      "occupation_or_coverage": "Retail Trades Industry",
+      "source_doc": "WB-267",
+      "page": "11"
+    },
+    {
+      "state": "ARKANSAS",
+      "year": "1955",
+      "min_wage": "1.25",
+      "rate_unit": "day",
+      "raw_printed_rate": "$1.25 a day",
+      "occupation_or_coverage": "Manufacturing, mechanical, or mercantile establishment",
+      "source_doc": "WB-267",
+      "page": "12"
+    },
+    {
+      "state": "ARKANSAS",
+      "year": "1955",
+      "min_wage": "1",
+      "rate_unit": "day",
+      "raw_printed_rate": "$1 a day",
+      "occupation_or_coverage": "Females: Inexperienced (6 months)",
+      "source_doc": "WB-267",
+      "page": "12"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.25 an hour",
+      "occupation_or_coverage": "Operators",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.25 an hour",
+      "occupation_or_coverage": "Women and minors: 1",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.25 an hour",
+      "occupation_or_coverage": "Other beauty culture occupations",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.25 an hour",
+      "occupation_or_coverage": "Maids, cleaning women, porters or shoeshine boys",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.25 an hour",
+      "occupation_or_coverage": "On senior student or temporary worker",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "1\u00bd times the regular rate",
+      "occupation_or_coverage": "Overtime: Exempt from overtime provision: Employees in a bona fide managerial, executive, or supervisory capacity on a salary basis of $80 or more a week.",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.15",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.15 an hour",
+      "occupation_or_coverage": "Women and minors: 1",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.20",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.20 an hour",
+      "occupation_or_coverage": "Until May 1, 1963",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.20",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.20 an hour",
+      "occupation_or_coverage": "Between May 1, 1963 and December 3, 1963",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1.25 an hour",
+      "occupation_or_coverage": "December 3, 1963",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.20",
+      "rate_unit": "hour",
+      "raw_printed_rate": "5 cents an hour less than basic minimum wage.",
+      "occupation_or_coverage": "Learners (beginners for first 4 weeks of employment with an employer)",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1963",
+      "min_wage": "1.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "1\u00bd times regular hourly rate",
+      "occupation_or_coverage": "Overtime: Exempt from overtime provision: Employees in a bona fide managerial, executive or executive employees on a salary basis of $75 or more a week.",
+      "source_doc": "WB-267",
+      "page": "44"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "1.00",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1 an hour",
+      "occupation_or_coverage": "Women and minors",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.85",
+      "rate_unit": "hour",
+      "raw_printed_rate": "85 cents an hour",
+      "occupation_or_coverage": "Students under 21 years",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.85",
+      "rate_unit": "hour",
+      "raw_printed_rate": "85 cents an hour",
+      "occupation_or_coverage": "Learners (new employees first 180 days of employment by employer)",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "1.65",
+      "rate_unit": "hour",
+      "raw_printed_rate": "1\u00bd times the regular hourly rate",
+      "occupation_or_coverage": "Persons with hourly rate in excess of $2",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "1.00",
+      "rate_unit": "hour",
+      "raw_printed_rate": "$1 an hour (less than 2 meals a day)",
+      "occupation_or_coverage": "Nonservice (except those serving persons in automobiles)",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.87",
+      "rate_unit": "hour",
+      "raw_printed_rate": "87 cents an hour (2 or more meals a day)",
+      "occupation_or_coverage": "Nonservice (serving persons in automobiles)",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.84",
+      "rate_unit": "hour",
+      "raw_printed_rate": "84 cents an hour (full board and lodging)",
+      "occupation_or_coverage": "Nonservice (serving persons in automobiles)",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.80",
+      "rate_unit": "hour",
+      "raw_printed_rate": "80 cents an hour (less than 2 meals a day)",
+      "occupation_or_coverage": "Service employees",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.67",
+      "rate_unit": "hour",
+      "raw_printed_rate": "67 cents an hour (2 or more meals a day)",
+      "occupation_or_coverage": "Service employees",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.66",
+      "rate_unit": "hour",
+      "raw_printed_rate": "66 cents an hour (less than 2 meals a day)",
+      "occupation_or_coverage": "Service employees",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.53",
+      "rate_unit": "hour",
+      "raw_printed_rate": "53 cents an hour (2 or more meals a day)",
+      "occupation_or_coverage": "Service employees",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.50",
+      "rate_unit": "hour",
+      "raw_printed_rate": "50 cents an hour (full board and lodging)",
+      "occupation_or_coverage": "Service employees",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "1.65",
+      "rate_unit": "hour",
+      "raw_printed_rate": "1\u00bd times the regular hourly rate",
+      "occupation_or_coverage": "Service employees",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "National",
+      "year": "1956",
+      "min_wage": "0.50",
+      "rate_unit": "day",
+      "raw_printed_rate": "50 cents a day in addition to wages otherwise earned",
+      "occupation_or_coverage": "Service employees",
+      "source_doc": "WB-267",
+      "page": "45"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "16.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$16 a week",
+      "occupation_or_coverage": "Retail",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "12.50",
+      "rate_unit": "week",
+      "raw_printed_rate": "$12.50 a week",
+      "occupation_or_coverage": "Inexperienced: First 6 months",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "14.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$14 a week",
+      "occupation_or_coverage": "Inexperienced: Second 6 months",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "18.72",
+      "rate_unit": "week",
+      "raw_printed_rate": "$18.72 a week",
+      "occupation_or_coverage": "Experienced: In laundry industry",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "57.00",
+      "rate_unit": "hour",
+      "raw_printed_rate": "57 cents an hour",
+      "occupation_or_coverage": "Part time.",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "Arizona",
+      "year": "1948",
+      "min_wage": "66.00",
+      "rate_unit": "hour",
+      "raw_printed_rate": "66 cents an hour",
+      "occupation_or_coverage": "Inexperienced and apprentices (3 months)",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "Arkansas",
+      "year": "1915",
+      "min_wage": "1.25",
+      "rate_unit": "day",
+      "raw_printed_rate": "$1.25 a day",
+      "occupation_or_coverage": "Females: Experienced",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "Arkansas",
+      "year": "1915",
+      "min_wage": "1.00",
+      "rate_unit": "day",
+      "raw_printed_rate": "$1 a day",
+      "occupation_or_coverage": "Inexperienced (6 months)",
+      "source_doc": "WB-227",
+      "page": "13"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.65",
+      "rate_unit": "hour",
+      "raw_printed_rate": "65 cents an hour",
+      "occupation_or_coverage": "Women and minors: Experienced",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.50",
+      "rate_unit": "hour",
+      "raw_printed_rate": "50 cents an hour",
+      "occupation_or_coverage": "Inexperienced: Women over 18 in skilled or semi-skilled occupations (200 hours)",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.65",
+      "rate_unit": "day",
+      "raw_printed_rate": "65 cents a day in addition to the minimum wage",
+      "occupation_or_coverage": "If employee works a split shift",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.65",
+      "rate_unit": "hour",
+      "raw_printed_rate": "65 cents an hour",
+      "occupation_or_coverage": "Women and minors",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.50",
+      "rate_unit": "hour",
+      "raw_printed_rate": "50 cents an hour",
+      "occupation_or_coverage": "Minors under 18",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.65",
+      "rate_unit": "day",
+      "raw_printed_rate": "65 cents a day in addition to the minimum wage",
+      "occupation_or_coverage": "If employee works a split shift",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.65",
+      "rate_unit": "hour",
+      "raw_printed_rate": "65 cents an hour",
+      "occupation_or_coverage": "Women and minors: Experienced",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.50",
+      "rate_unit": "hour",
+      "raw_printed_rate": "50 cents an hour",
+      "occupation_or_coverage": "Inexperienced: Women over 18 in skilled or semi-skilled occupations (200 hours)",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "California",
+      "year": "1947",
+      "min_wage": "0.65",
+      "rate_unit": "day",
+      "raw_printed_rate": "65 cents a day in addition to the minimum wage",
+      "occupation_or_coverage": "If employee works a split shift",
+      "source_doc": "WB-227",
+      "page": "15"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1943",
+      "min_wage": "0.325",
+      "rate_unit": "hour",
+      "raw_printed_rate": "32\u00bd cents an hour",
+      "occupation_or_coverage": "Beauty culture",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1943",
+      "min_wage": "0.35",
+      "rate_unit": "hour",
+      "raw_printed_rate": "35\u00bd cents an hour",
+      "occupation_or_coverage": "Restaurant",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1943",
+      "min_wage": "0.49",
+      "rate_unit": "hour",
+      "raw_printed_rate": "49\u00bc cents an hour",
+      "occupation_or_coverage": "Restaurant",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.45",
+      "rate_unit": "hour",
+      "raw_printed_rate": "45 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.48",
+      "rate_unit": "hour",
+      "raw_printed_rate": "48 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.675",
+      "rate_unit": "hour",
+      "raw_printed_rate": "67\u00bd cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.50",
+      "rate_unit": "hour",
+      "raw_printed_rate": "50 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.45",
+      "rate_unit": "hour",
+      "raw_printed_rate": "45 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.45",
+      "rate_unit": "hour",
+      "raw_printed_rate": "45 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.22",
+      "rate_unit": "week",
+      "raw_printed_rate": "$2.2 a week",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.50",
+      "rate_unit": "day",
+      "raw_printed_rate": "50 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.45",
+      "rate_unit": "hour",
+      "raw_printed_rate": "45 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.22",
+      "rate_unit": "week",
+      "raw_printed_rate": "$2.2 a week",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1940",
+      "min_wage": "0.50",
+      "rate_unit": "day",
+      "raw_printed_rate": "50 cents an hour",
+      "occupation_or_coverage": "Laundry and cleaning and dyeing",
+      "source_doc": "WB-227",
+      "page": "29"
+    },
+    {
+      "state": "Arizona",
+      "year": "1938",
+      "min_wage": "16.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$16 a week",
+      "occupation_or_coverage": "Retail",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "Arizona",
+      "year": "1938",
+      "min_wage": "0.35",
+      "rate_unit": "hour",
+      "raw_printed_rate": "35 cents an hour",
+      "occupation_or_coverage": "Retail",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "Arizona",
+      "year": "1938",
+      "min_wage": "12.50",
+      "rate_unit": "week",
+      "raw_printed_rate": "$12.50 a week",
+      "occupation_or_coverage": "Retail",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "Arizona",
+      "year": "1938",
+      "min_wage": "0.275",
+      "rate_unit": "hour",
+      "raw_printed_rate": "27\u00bd cents an hour",
+      "occupation_or_coverage": "Retail",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "Arizona",
+      "year": "1938",
+      "min_wage": "14.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$14 a week",
+      "occupation_or_coverage": "Retail",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "Arizona",
+      "year": "1938",
+      "min_wage": "0.30",
+      "rate_unit": "hour",
+      "raw_printed_rate": "30 cents an hour",
+      "occupation_or_coverage": "Retail",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "Arkansas",
+      "year": "1915",
+      "min_wage": "1.25",
+      "rate_unit": "day",
+      "raw_printed_rate": "$1.25 a day",
+      "occupation_or_coverage": "Manufacturing",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "Arkansas",
+      "year": "1915",
+      "min_wage": "1.00",
+      "rate_unit": "day",
+      "raw_printed_rate": "$1 a day",
+      "occupation_or_coverage": "Manufacturing",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "16.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$16 a week",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "12.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$12 a week",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "10.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$10 a week",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "11.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$11 a week",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "12.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$12 a week",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "14.00",
+      "rate_unit": "week",
+      "raw_printed_rate": "$14 a week",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "0.40",
+      "rate_unit": "hour",
+      "raw_printed_rate": "40 cents an hour",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "California",
+      "year": "1923",
+      "min_wage": "0.30",
+      "rate_unit": "hour",
+      "raw_printed_rate": "30 cents an hour",
+      "occupation_or_coverage": "Mercantile",
+      "source_doc": "WB-167",
+      "page": "9"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1937",
+      "min_wage": "0.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "20 cents an hour",
+      "occupation_or_coverage": "women's house dresses",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1937",
+      "min_wage": "0.15",
+      "rate_unit": "hour",
+      "raw_printed_rate": "15 cents an hour",
+      "occupation_or_coverage": "inexperienced (6 months)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "25 cents an hour",
+      "occupation_or_coverage": "licensed operators and hairdressers (less than 1 year)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.3125",
+      "rate_unit": "hour",
+      "raw_printed_rate": "31 1/4 cents an hour",
+      "occupation_or_coverage": "licensed hairdressers",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.25",
+      "rate_unit": "hour",
+      "raw_printed_rate": "25 cents an hour",
+      "occupation_or_coverage": "students working on customers",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.1325",
+      "rate_unit": "hour",
+      "raw_printed_rate": "33 cents an hour",
+      "occupation_or_coverage": "Zone A (Bergen, Essex, Hudson, Middlesex, Morris, Passaic, and Union Counties)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.1325",
+      "rate_unit": "hour",
+      "raw_printed_rate": "33 cents an hour",
+      "occupation_or_coverage": "Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.12",
+      "rate_unit": "hour",
+      "raw_printed_rate": "30 cents an hour",
+      "occupation_or_coverage": "Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.104",
+      "rate_unit": "hour",
+      "raw_printed_rate": "26 cents an hour",
+      "occupation_or_coverage": "Suburban zone (Cape May, Cumberland, Hunterdon, Salem, Sussex, Warren)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.1325",
+      "rate_unit": "hour",
+      "raw_printed_rate": "33 cents an hour",
+      "occupation_or_coverage": "Zone A (Bergen, Essex, Hudson, Middlesex, Morris, Passaic, and Union Counties)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.1325",
+      "rate_unit": "hour",
+      "raw_printed_rate": "33 cents an hour",
+      "occupation_or_coverage": "Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.12",
+      "rate_unit": "hour",
+      "raw_printed_rate": "30 cents an hour",
+      "occupation_or_coverage": "Zone B (Burlington, Camden, Gloucester, Mercer, Somerset)",
+      "source_doc": "WB-167",
+      "page": "25"
+    },
+    {
+      "state": "New Jersey",
+      "year": "1938",
+      "min_wage": "0.104",
+      "rate_unit": "hour",
+      "raw_printed_rate": "26 cents an hour",
+      "occupation_or_coverage": "Suburban zone (Cape May, Cumberland, Hunterdon, Salem, Sussex, Warren)",
+      "source_doc": "WB-167",
+      "page": "25"
+    }
+  ]
+}
